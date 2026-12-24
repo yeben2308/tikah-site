@@ -88,7 +88,7 @@ video.fill{opacity:0}video.fill.on{opacity:1}
 .nav>ul{display:flex}
 .nav li{position:relative;flex:1 1 auto;text-align:center}
 .nav a{display:block;font:400 16px/33px var(--body);color:#fff;direction:rtl;white-space:nowrap;transition:color .4s}
-.nav a:hover,.nav a[aria-current]{color:var(--navy)}
+.nav a:hover,.nav a[aria-current]{color:#fff;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 .nav li ul{position:absolute;top:100%;left:0;right:0;padding-top:7px;visibility:hidden;opacity:0}
 .nav li:hover ul,.nav li:focus-within ul{visibility:visible;opacity:1}
 .nav li ul a{background:var(--navy);line-height:31px;color:#fff}
@@ -148,7 +148,7 @@ main .results-list{padding:0}
   .nav>ul{display:block}
   .nav li{text-align:start}
   .nav a{font-size:calc(16*var(--u));font-weight:700;line-height:calc(42*var(--u));color:var(--navy)}
-  .nav a:hover,.nav a[aria-current]{color:var(--purple)}
+  .nav a:hover,.nav a[aria-current]{color:var(--purple);text-decoration:none}
   .nav li ul{display:none;position:static;visibility:visible;opacity:1;padding:0 calc(12*var(--u)) 0 0}
   .nav li ul a{background:none;color:var(--navy);line-height:calc(36*var(--u))}
   .sub-toggle{display:block;position:absolute;left:calc(-10*var(--u));top:0;width:calc(44*var(--u));height:calc(42*var(--u));background:none;border:0;cursor:pointer}
