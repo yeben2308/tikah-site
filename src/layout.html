@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{robots}}
+<link rel="canonical" href="{{canonical}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="preload" href="/fonts/poppins-latin-200-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script src="/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="head">
+  <div class="head-top">
+    <a class="logo" href="/"><img src="/img/logo.webp" alt="תיכון עירוני מקיף קריית חיים, לעמוד הבית" width="188" height="137"></a>
+    <ul class="social">
+      <li><a href="https://www.facebook.com/profile.php?id=100020097873127" target="_blank" rel="noopener" aria-label="פייסבוק"><svg viewBox="0 0 33 33"><circle cx="16.500" cy="16.500" r="12.500" fill="#0c79ee"/><path d="M18.200 29v-9.200h3.300l.6-3.700h-3.900v-2.300c0-1.200.6-2 2.100-2h1.900V8.600c-.5-.1-1.600-.2-2.700-.2-3.100 0-5 1.800-5 4.900v2.800h-3.400v3.700h3.400V29z" fill="#fff"/></svg></a></li>
+      <li><a href="https://www.instagram.com/explore/locations/115174848497289/" target="_blank" rel="noopener" aria-label="אינסטגרם"><svg viewBox="0 0 33 33" fill="none" stroke="url(#ig)" stroke-width="2.500"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fdb52b"/><stop offset=".45" stop-color="#ee1c53"/><stop offset="1" stop-color="#9a1de0"/></linearGradient></defs><rect x="5.300" y="5.300" width="22.400" height="22.400" rx="6.200"/><circle cx="16.500" cy="16.500" r="5.200"/><circle cx="23" cy="10" r=".6"/></svg></a></li>
+      <li><a href="https://www.youtube.com/@user-wi2uy5eg4t" target="_blank" rel="noopener" aria-label="יוטיוב"><svg viewBox="0 0 33 33"><rect x="2.500" y="7" width="28" height="19.500" rx="5" fill="#f00"/><path d="M13.700 12.600v8.300l7.200-4.150z" fill="#fff"/></svg></a></li>
+    </ul>
+    <p class="site-title"><a href="/">תיכון עירוני מקיף קריית חיים</a></p>
+    <p class="slogan">תיכון של החיים <span>!</span></p>
+    <form class="search" action="/search/" role="search">
+      <button aria-label="חיפוש"><svg viewBox="5 5 14 14" aria-hidden="true"><path fill="currentColor" d="m15.683 14.600 3.265 3.265a.2.2 0 0 1 0 .282l-.8.801a.2.2 0 0 1-.283 0l-3.266-3.265a5.961 5.961 0 1 1 1.084-1.084zm-4.727 1.233a4.877 4.877 0 1 0 0-9.754 4.877 4.877 0 0 0 0 9.754"/></svg></button>
+      <input type="search" name="q" placeholder="חיפוש..." aria-label="חיפוש באתר">
+    </form>
+    <button class="burger" aria-label="תפריט" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
+  </div>
+  <nav class="nav" id="nav" aria-label="תפריט ראשי">
+    <button class="close" aria-label="סגירת התפריט"></button>
+    <ul>
+      {{menu}}
+    </ul>
+  </nav>
+</header>
+<main id="main">
+{{content}}
+</main>
+<footer>
+{{footer}}
+</footer>
+<a class="to-top" href="#top" aria-label="חזרה לראש העמוד"><svg viewBox="0 0 24 44" aria-hidden="true" fill="#fff" stroke="#1d1d36" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"><path d="M1.5 24V4.2a2.6 2.6 0 0 1 5.2 0V15a2.5 2.5 0 0 1 5-.5v2.300a2.5 2.5 0 0 1 5 0V19a2.5 2.5 0 0 1 5.3.5V32a10.250 10.250 0 0 1-20.500 0z"/><path d="M1.5 24.5H15a2.4 2.4 0 0 1 0 4.8H8c4 .8 7 3.5 7.300 7.200M6.700 15v7M11.700 16.500V22M16.700 19v4" fill="none"/></svg></a>
+</body>
+</html>
